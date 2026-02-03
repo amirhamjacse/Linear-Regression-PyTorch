@@ -165,13 +165,9 @@ checkpoints/model.pth
 
 That means everything works correctly.
 
----
-
-If it doesn’t run, paste the exact error message and I’ll fix it.
 
 
-
-
+```
 🥇 Step 1 — Linear Regression (Very Simple Model)
 
 Goal: Understand tensors, loss, optimizer, training loop.
@@ -192,3 +188,5 @@ Backpropagation
 Optimizers
 
 This builds your foundation.
+
+```
