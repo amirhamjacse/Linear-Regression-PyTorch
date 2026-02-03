@@ -1,14 +1,15 @@
+```
 mkdir -p data/raw data/processed
 mkdir -p src configs notebooks checkpoints logs
 touch src/__init__.py
 touch src/model.py src/dataset.py src/train.py src/evaluate.py src/utils.py
 touch configs/config.yaml
 touch requirements.txt README.md
+```
 
 
 
-
-
+```
 ai_project/
 │
 ├── venv/
@@ -35,7 +36,7 @@ ai_project/
 │
 ├── requirements.txt
 └── README.md
-
+```
 
 
 
