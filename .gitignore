@@ -1,0 +1,57 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+.env/
+.env.*
+
+# =========================
+# PyTorch / AI
+# =========================
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+# Logs
+logs/
+runs/
+events.out.tfevents.*
+
+# =========================
+# Data (usually large)
+# =========================
+data/raw/
+data/processed/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# System Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Config Secrets
+# =========================
+*.env
+*.key
